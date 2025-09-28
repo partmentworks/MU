@@ -1,0 +1,5 @@
+<?xml version="1.0" ?>
+<config>
+	<basic listenport="7845"/>
+	<mysql ip="101.132.110.180"/>
+</config>

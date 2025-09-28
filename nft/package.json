@@ -1,0 +1,22 @@
+{
+	"name": "@quantlytica",
+	"version": "1.0.0",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com"
+	},
+	"scripts": {
+		"deploy": "npx hardhat run scripts/deploy.js --network deploy_network",
+		"upgrade": "npx hardhat run scripts/upgrade.js --network deploy_network",
+		"verify": "npx hardhat run scripts/verify.js --network deploy_network"
+	},
+	"dependencies": {
+		"@openzeppelin/contracts": "^4.8.0",
+		"@openzeppelin/contracts-upgradeable": "^4.8.0"
+	},
+	"devDependencies": {
+		"@nomicfoundation/hardhat-toolbox": "^2.0.1",
+		"dotenv": "^16.0.3",
+		"hardhat": "^2.12.7"
+	}
+}

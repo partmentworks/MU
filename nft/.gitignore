@@ -1,0 +1,10 @@
+.vscode
+.env
+node_modules
+coverage
+artifacts
+cache
+coverage.json
+/node_modules/
+package-lock.json
+yarn.lock

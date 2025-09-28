@@ -1,0 +1,17 @@
+{
+	"contractParams": "./config/config.json",
+	"ProxyAdmin": {
+		"address": ""
+	},
+	"MultiSig": {
+		"owners":[],
+		"addressImpl": "",
+		"address": ""
+	},
+	"ArmToken": {
+		"name": "CQArm Token",
+		"symbol": "ARMT",
+		"addressImpl": "",
+		"address": ""
+	}
+}
